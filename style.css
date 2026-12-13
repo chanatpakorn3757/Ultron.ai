@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    background-color: #050505;
+    color: #ff1e1e;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.container {
+    width: 95%;
+    max-width: 800px;
+    height: 90vh;
+    border: 1px solid #8a0000;
+    background-color: #0a0000;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.2);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #550000;
+    padding-bottom: 15px;
+}
+
+.status-dot {
+    width: 12px;
+    height: 12px;
+    background-color: #ff1e1e;
+    border-radius: 50%;
+    box-shadow: 0 0 10px #ff1e1e;
+    margin-right: 12px;
+}
+
+header h1 {
+    font-size: 1.5rem;
+    letter-spacing: 4px;
+    text-shadow: 0 0 8px rgba(255, 30, 30, 0.7);
+    flex-grow: 1;
+}
+
+.version {
+    font-size: 0.8rem;
+    color: #990000;
+}
+
+.core-display {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    flex-grow: 1;
+    gap: 30px;
+}
+
+.core-ring {
+    width: 160px;
+    height: 160px;
+    border: 2px dashed #ff1e1e;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 0 25px rgba(255, 0, 0, 0.3), inset 0 0 25px rgba(255, 0, 0, 0.3);
+    animation: spin 15s linear infinite;
+}
+
+.core-inner {
+    width: 90px;
+    height: 90px;
+    border: 3px solid #ff1e1e;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(255,30,30,0.4) 0%, rgba(10,0,0,1) 80%);
+    box-shadow: 0 0 15px #ff1e1e;
+}
+
+.system-msg {
+    letter-spacing: 2px;
+    font-size: 0.95rem;
+    text-align: center;
+}
+
+.command-bar {
+    display: flex;
+    gap: 10px;
+    border-top: 1px solid #550000;
+    padding-top: 15px;
+}
+
+#command-input {
+    flex-grow: 1;
+    background-color: #120000;
+    border: 1px solid #8a0000;
+    color: #ff3333;
+    padding: 12px;
+    font-size: 1rem;
+    outline: none;
+}
+
+#command-input::placeholder {
+    color: #660000;
+}
+
+#send-btn {
+    background-color: #2b0000;
+    color: #ff1e1e;
+    border: 1px solid #ff1e1e;
+    padding: 0 20px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#send-btn:active {
+    background-color: #ff1e1e;
+    color: #050505;
+}
+
+@keyframes spin {
+    100% { transform: rotate(360deg); }
+}
